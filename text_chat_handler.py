@@ -12,6 +12,11 @@ from typing import Optional, Dict, Any
 from livekit import agents
 from tools import get_weather, search_web, send_email
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 logger = logging.getLogger(__name__)
 
 
