@@ -11,6 +11,8 @@ from tools import get_weather, search_web, send_email
 from text_chat_handler import TextChatHandler
 import logging
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 
